@@ -1,0 +1,445 @@
+/* ================================================================
+   GHOST_TERMINAL — style.qss
+   Thème : Phosphor Green / Terminal Hacker
+   ================================================================ */
+
+/* ── Base globale ─────────────────────────────────────────────── */
+
+QMainWindow, QWidget {
+    background-color: #0a0a0a;
+    color: #00ff41;
+    font-family: "Courier New", "Lucida Console", monospace;
+    font-size: 12px;
+}
+
+/* ── Sidebar gauche ───────────────────────────────────────────── */
+
+QWidget#sidebar-left {
+    background-color: #060606;
+    border-right: 1px solid #00ff41;
+}
+
+/* Logo ASCII */
+QLabel#logo-1, QLabel#logo-2, QLabel#logo-3,
+QLabel#logo-4, QLabel#logo-5, QLabel#logo-6 {
+    color: #00ff41;
+    font-size: 5px;
+    font-family: "Courier New", monospace;
+    letter-spacing: 0px;
+}
+
+QLabel#access-badge {
+    color: #ff6600;
+    font-size: 10px;
+    font-weight: bold;
+    background-color: #1a0a00;
+    border: 1px solid #ff6600;
+    padding: 3px 6px;
+    border-radius: 2px;
+}
+
+QLabel#session-id {
+    color: #005500;
+    font-size: 10px;
+}
+
+/* ── Barre du haut ────────────────────────────────────────────── */
+
+QWidget#sidebar-up {
+    background-color: #030303;
+    border-bottom: 1px solid #003300;
+}
+
+QLabel#top-ip, QLabel#top-uptime {
+    color: #006600;
+    font-size: 11px;
+}
+
+QLabel#top-status {
+    color: #00ff41;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* ── Contenu principal ────────────────────────────────────────── */
+
+QWidget#main-content {
+    background-color: #0a0a0a;
+}
+
+/* ── Titres de page ───────────────────────────────────────────── */
+
+QLabel#page-title {
+    color: #00ff41;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    border-bottom: 1px solid #003300;
+    padding-bottom: 6px;
+}
+
+QLabel#section-title {
+    color: #00cc33;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* ── Cartes statistiques ──────────────────────────────────────── */
+
+QFrame#card-cpu, QFrame#card-ram,
+QFrame#card-net, QFrame#card-proc {
+    background-color: #050505;
+    border: 1px solid #003300;
+    border-radius: 2px;
+}
+
+QFrame#card-cpu:hover, QFrame#card-ram:hover,
+QFrame#card-net:hover, QFrame#card-proc:hover {
+    border-color: #00ff41;
+    background-color: #0a0f0a;
+}
+
+QLabel#card-cpu-lbl, QLabel#card-ram-lbl,
+QLabel#card-net-lbl, QLabel#card-proc-lbl {
+    color: #006600;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+QLabel#card-cpu-val, QLabel#card-ram-val,
+QLabel#card-net-val, QLabel#card-proc-val {
+    color: #00ff41;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ── Stats réseau (bas netscan) ───────────────────────────────── */
+
+QFrame {
+    background-color: transparent;
+}
+
+/* ── Boutons de navigation sidebar ───────────────────────────── */
+
+QWidget#sidebar-left QPushButton {
+    background-color: transparent;
+    color: #006600;
+    border: none;
+    border-left: 2px solid transparent;
+    text-align: left;
+    padding: 8px 10px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    border-radius: 0px;
+}
+
+QWidget#sidebar-left QPushButton:hover {
+    color: #00ff41;
+    border-left: 2px solid #00ff41;
+    background-color: #0a1a0a;
+}
+
+QWidget#sidebar-left QPushButton:pressed {
+    color: #ffffff;
+    background-color: #0d2a0d;
+}
+
+/* Bouton TERMINATE */
+QPushButton#btn-kill {
+    background-color: #1a0000 !important;
+    color: #ff0000 !important;
+    border: 1px solid #660000 !important;
+    border-left: 2px solid #ff0000 !important;
+    border-radius: 0px;
+    padding: 8px 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+QPushButton#btn-kill:hover {
+    background-color: #2a0000 !important;
+    color: #ff4444 !important;
+    border-color: #ff0000 !important;
+}
+
+/* ── Boutons généraux ─────────────────────────────────────────── */
+
+QPushButton {
+    background-color: #0a1a0a;
+    color: #00ff41;
+    border: 1px solid #003300;
+    border-radius: 2px;
+    padding: 6px 18px;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+QPushButton:hover {
+    background-color: #0f2a0f;
+    border-color: #00ff41;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background-color: #001a00;
+    color: #00ff41;
+}
+
+QPushButton#btn-refresh, QPushButton#btn-scan,
+QPushButton#btn-reload-logs {
+    background-color: #001a00;
+    border-color: #005500;
+}
+
+QPushButton#btn-clear-logs {
+    background-color: #1a0a00;
+    color: #ff6600;
+    border-color: #663300;
+}
+
+QPushButton#btn-clear-logs:hover {
+    background-color: #2a1000;
+    border-color: #ff6600;
+}
+
+/* ── Inputs ───────────────────────────────────────────────────── */
+
+QLineEdit {
+    background-color: #060606;
+    color: #00ff41;
+    border: 1px solid #003300;
+    border-radius: 2px;
+    padding: 5px 10px;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    selection-background-color: #003300;
+}
+
+QLineEdit:focus {
+    border-color: #00ff41;
+    background-color: #0a0f0a;
+}
+
+QLineEdit::placeholder {
+    color: #003300;
+}
+
+/* ── Dropdown ─────────────────────────────────────────────────── */
+
+QComboBox {
+    background-color: #060606;
+    color: #00ff41;
+    border: 1px solid #003300;
+    border-radius: 2px;
+    padding: 5px 10px;
+    font-family: "Courier New", monospace;
+    min-width: 140px;
+}
+
+QComboBox:hover {
+    border-color: #00ff41;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QComboBox::down-arrow {
+    color: #00ff41;
+    width: 10px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #060606;
+    color: #00ff41;
+    border: 1px solid #00ff41;
+    selection-background-color: #003300;
+    outline: none;
+}
+
+/* ── Checkbox ─────────────────────────────────────────────────── */
+
+QCheckBox {
+    color: #00cc33;
+    spacing: 8px;
+    font-size: 12px;
+}
+
+QCheckBox:hover {
+    color: #00ff41;
+}
+
+QCheckBox::indicator {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #003300;
+    background-color: #060606;
+    border-radius: 1px;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #003300;
+    border-color: #00ff41;
+}
+
+QCheckBox::indicator:hover {
+    border-color: #00ff41;
+}
+
+/* ── Séparateur ───────────────────────────────────────────────── */
+
+QFrame[frameShape="4"],  /* HLine */
+QFrame[frameShape="5"] { /* VLine */
+    color: #003300;
+    background-color: #003300;
+    border: none;
+    max-height: 1px;
+}
+
+/* ── Table ────────────────────────────────────────────────────── */
+
+QTableWidget {
+    background-color: #060606;
+    color: #00cc33;
+    border: 1px solid #003300;
+    border-radius: 0px;
+    gridline-color: #001a00;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    selection-background-color: #003300;
+    selection-color: #00ff41;
+}
+
+QHeaderView::section {
+    background-color: #030303;
+    color: #006600;
+    border: none;
+    border-right: 1px solid #003300;
+    border-bottom: 1px solid #00ff41;
+    padding: 5px 10px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+QTableWidget::item:hover {
+    background-color: #0a1a0a;
+    color: #00ff41;
+}
+
+/* ── Onglets ──────────────────────────────────────────────────── */
+
+QTabWidget::pane {
+    border: 1px solid #003300;
+    background-color: #060606;
+    top: -1px;
+}
+
+QTabBar {
+    background-color: transparent;
+}
+
+QTabBar::tab {
+    background-color: #030303;
+    color: #005500;
+    border: 1px solid #003300;
+    border-bottom: none;
+    padding: 6px 20px;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:hover {
+    color: #00cc33;
+    background-color: #0a0f0a;
+    border-color: #006600;
+}
+
+QTabBar::tab:selected {
+    color: #00ff41;
+    background-color: #060606;
+    border-color: #00ff41;
+    border-bottom: 1px solid #060606;
+    font-weight: bold;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────────── */
+
+QScrollBar:vertical {
+    background-color: #060606;
+    width: 8px;
+    border: none;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #003300;
+    border-radius: 4px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #00ff41;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical,
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+    border: none;
+}
+
+QScrollBar:horizontal {
+    background-color: #060606;
+    height: 8px;
+    border: none;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #003300;
+    border-radius: 4px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #00ff41;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal,
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: none;
+    border: none;
+}
+
+/* ── ScrollArea ───────────────────────────────────────────────── */
+
+QScrollArea {
+    border: 1px solid #003300;
+    background-color: #060606;
+}
+
+QScrollArea > QWidget > QWidget {
+    background-color: #060606;
+}
+
+/* ── Labels dans les logs ─────────────────────────────────────── */
+
+QScrollArea QLabel {
+    color: #007700;
+    font-size: 11px;
+    padding: 1px 4px;
+    background-color: transparent;
+}
+
+QScrollArea QLabel:hover {
+    color: #00ff41;
+    background-color: #0a1a0a;
+}
